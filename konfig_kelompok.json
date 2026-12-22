@@ -1,0 +1,34 @@
+{
+  "kelompok": 9,
+  "anggota": [
+    [
+      "Nabil aryo Suharnoto",
+      "25031554092"
+    ],
+    [
+      "Aulia Lutfi Tri malika",
+      "25031554134"
+    ],
+    [
+      "Leonard Saputra",
+      "25031554230"
+    ],
+    [
+      "Moses Yeshara Freno",
+      "25031554177"
+    ]
+  ],
+  "konfig": {
+    "seed": 9237,
+    "n_entri": 5000,
+    "ukuran_batch": 500,
+    "algoritma_ttd": "ed25519",
+    "n_ukur_verifikasi": [
+      1000,
+      10000
+    ],
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "bc9d9cfe",
+  "algoritma_ttd": "ed25519"
+}
